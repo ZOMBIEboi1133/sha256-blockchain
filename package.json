@@ -1,0 +1,31 @@
+{
+  "name": "blockchain-simulator",
+  "version": "1.0.0",
+  "description": "Oddiy lekin to'liq blockchain simulyatori - SHA-256 hashing va Proof-of-Work mining bilan",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/blockchain-simulator.git"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "blockchain",
+    "bitcoin",
+    "cryptocurrency",
+    "mining",
+    "proof-of-work",
+    "sha256",
+    "hash",
+    "simulator",
+    "educational",
+    "uzbek"
+  ],
+  "author": "Developer",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
